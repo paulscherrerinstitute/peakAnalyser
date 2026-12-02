@@ -9,7 +9,9 @@ USR_CXXFLAGS_Linux += -std=c++11
 
 LIBRARY_IOC = peakAnalyser
 
+ifeq ($(ASIO_EXTERNAL), NO)
 USR_INCLUDES += -I ../extern
+endif
 
 LIB_SRCS += base64.cpp
 LIB_SRCS += HTTPCommon.cpp
